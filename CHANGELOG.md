@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Development only, nothing to do on a project: a local PHPStan stub says that `__()`, `_x()`, `_n_noop()` and `_nx_noop()` take any string, as `php-stubs/wordpress-stubs` 7.2.0 now types them `literal-string`, which a runtime translator cannot satisfy.
+
 ## [0.1.1] - 2026-11-12
 
 ### Fixed
